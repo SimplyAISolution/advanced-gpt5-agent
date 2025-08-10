@@ -33,6 +33,9 @@ The **Next-Gen Transparent AI Agent Framework** is built to address three core c
 
 This system enables **real-time human-AI collaboration**, allowing any user to not just *get answers*, but **see exactly how the AI thinks, decides, and acts.**
 
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/f80c56a9-77ce-4c63-a9b6-92f1eb60bcef" />
+
 ---
 
 ## ✨ Key Features
